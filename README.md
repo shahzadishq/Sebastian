@@ -2,6 +2,7 @@
 
 - Design 1: `/`
 - Design 2: `/design-2/`
+- Design 3: `/design-3/`
 
 Statische Seiten ohne Build-Schritt: HTML, CSS und `fonts/`.
 
