@@ -1,6 +1,9 @@
 # Fußpflege Baumbach, Startseite (Designentwurf)
 
-Statische Seite ohne Build-Schritt: `index.html`, `style.css`, `script.js`, `fonts/`.
+- Design 1: `/`
+- Design 2: `/design-2/`
+
+Statische Seiten ohne Build-Schritt: `index.html`, `style.css`, `script.js`, `fonts/`.
 
 - Texte, Farben, Schriften und Praxisfotos: fusspflegebaumbach.com
 - Symbolfotos: Unsplash
